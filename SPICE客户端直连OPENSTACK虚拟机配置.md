@@ -11,7 +11,7 @@
 | enabled | True | 
 | html5proxy_base_url | http://127.0.0.1:6082/spice_auto.html |
 | keymap | en-us |
-| server_listen | 127.0.0.1 |
+| server_listen | 0.0.0.0 |
 | server_proxyclient_address | 127.0.0.1 |
 
 3.运行虚拟机的server端安装spice服务包：
